@@ -1,0 +1,6 @@
+customtkinter
+firebase-admin
+Pillow
+reportlab
+requests
+googlesearch-python
